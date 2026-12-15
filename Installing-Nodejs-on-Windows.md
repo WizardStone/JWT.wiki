@@ -3,4 +3,7 @@ To test nodejs and NPM have been installed properly open a PowerShell window and
 ```
 node -e "console.log('nodejs is successfully installed')" 
 ```
-If it is working continue.
+If it is working continue through this guide.
+
+
+If you would like to add support for other OS please contribute.
